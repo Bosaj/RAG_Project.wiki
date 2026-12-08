@@ -1,5 +1,7 @@
 # Welcome to the RAG_Project Wiki
 
+**Live showcase:** <https://bosaj.github.io/RAG_Project/> (README and notebooks rendered on GitHub Pages)
+
 Comprehensive, production-grade documentation for `RAG_Project`.
 
 ## 🚀 Navigation
